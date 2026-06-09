@@ -1,0 +1,16 @@
+{
+  "name": "manju-ai-studio",
+  "version": "1.0.0",
+  "description": "本机/局域网可用的漫剧 AI 制作工作台 V1",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "keywords": [
+    "manju",
+    "ai",
+    "studio"
+  ],
+  "license": "UNLICENSED"
+}

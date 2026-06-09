@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offtime</title>
+    <script>
+      (() => {
+        try {
+          localStorage.removeItem("manju:ui-theme");
+        } catch {
+        }
+        document.documentElement.dataset.theme = "light";
+      })();
+    </script>
+    <link rel="stylesheet" href="/styles.css?v=role-gallery-20260608" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script src="/app.js?v=role-gallery-20260608" defer></script>
+  </body>
+</html>
